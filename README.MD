@@ -1,4 +1,4 @@
-# Raspberry Pi headless server setup (with Blocky)
+# NIXOS config for Raspberry Pi headless server setup (with Blocky)
 ## Getting Started
 connect keyboard and run:
 ```bash
